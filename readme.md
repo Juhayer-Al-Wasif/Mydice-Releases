@@ -1,35 +1,23 @@
 # My Dice
 
-Ad-free carved wood **Ludo** (Classic & Quick) and **Snakes & Ladders** for Android — **2 to 8 players**, online or offline.
+Android board games for 2 to 8 players: Ludo (Classic and Quick) and Snakes & Ladders. Play offline on one phone, against bots, or in private online rooms with friends. No ads.
 
-<p align="center">
-  <a href="https://mydice.web.app"><strong>Visit Website</strong></a> &nbsp;•&nbsp;
-  <a href="https://github.com/Juhayer-Al-Wasif/Royale-Dice-Releases/releases/latest/download/RoyalDice-latest.apk"><strong>Download Latest APK</strong></a> &nbsp;•&nbsp;
-  <a href="https://github.com/Juhayer-Al-Wasif/Royale-Dice-Releases/releases/latest"><strong>Release Notes</strong></a>
-</p>
+## Download
 
-## Highlights
+- [Download MyDice-latest.apk](https://github.com/Juhayer-Al-Wasif/Mydice-Releases/releases/latest/download/MyDice-latest.apk)
+- Website: https://mydice.web.app
+- Compatibility: Android 7.0 through Android 17
 
-- **Ludo (Classic & Quick) + Snakes & Ladders** — 2 to 8 players in one app
-- **Play Offline or Online** — Pass & Play with friends, mix in AI bots, or host/join public and private online rooms with live chat & emoji reactions
-- **Physics Dice** — Smooth, tactile dice rolling and full-screen drag-to-throw mode
-- **Board & Piece Themes** — Customize your tabletop, pieces, dice style, sound, haptics, and Battery Saver mode
-- **Sign In Your Way** — Google Sign-In or passwordless Email Link (works with any email address) to save stats and play online
-- **Seamless In-App Updates** — Get new versions right inside the app without losing settings or progress (also works for offline guests)
-- **Zero Ads · Zero Tracking · Free**
+## Install or Update
 
-## Download & Install
+1. Download `MyDice-latest.apk` on your phone.
+2. Open the file and allow installs from your browser or file manager if prompted.
+3. Tap Install (or Update to keep your settings and progress).
 
-1. Download **`RoyalDice-latest.apk`** from the [latest release](https://github.com/Juhayer-Al-Wasif/Royale-Dice-Releases/releases/latest) or from **[mydice.web.app](https://mydice.web.app)**.
-2. Open the APK on your Android phone (**Android 7.0 through Android 17** supported) and allow installs from your browser when prompted.
-3. Future updates install directly inside **My Dice**.
-
-> *Upgrading from an older build signed with a different key?* Uninstall the old copy once, install the latest APK from this page, and all future updates will install smoothly over it.
+After installing once, the app can check for new releases and prompt you to update from the home screen.
 
 ## Feedback
 
-Have a bug report or feature idea? Use **Send Feedback** inside the app or email **lolfc279@gmail.com**.
+Send bug reports or suggestions to [lolfc279@gmail.com](mailto:lolfc279@gmail.com).
 
----
-
-<p align="center">made with 🫶🏻 by wasif</p>
+made with 🫶🏻 by wasif
